@@ -3,7 +3,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollReveal();
   initCursorGlow();
   initContactForm();
-  initSkillBars();
 });
 
 function initNavigation() {
